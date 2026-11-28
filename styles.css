@@ -304,6 +304,8 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .result-table thead th { color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; border-bottom: 1px solid var(--text); }
 .result-table tr.highlight td { color: var(--text); font-weight: 600; background: #f1f3ee; }
 .citation { margin: 22px 0 0; padding: 18px 20px; overflow-x: auto; color: var(--text); background: var(--surface); border: 1px solid var(--line); font: 12px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.copy-citation { margin: 8px 0 0; padding: 6px 12px; border: 1px solid var(--line); color: var(--text); background: transparent; font-family: inherit; font-size: 12px; font-weight: 500; line-height: 1.4; cursor: pointer; }
+.copy-citation:hover { border-color: var(--text); }
 
 @media (max-width: 760px) {
   .wrap, .site-header, .project-page .wrap, .project-page .site-header { width: min(100% - 32px, 980px); }

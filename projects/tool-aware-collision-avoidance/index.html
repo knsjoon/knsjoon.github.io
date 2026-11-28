@@ -4,6 +4,36 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots. IEEE RA-L 2025.">
   <title>Learning Fast, Tool-Aware Collision Avoidance — Seok Joon Kim</title>
+  <link rel="canonical" href="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/">
+  <meta name="author" content="Seok Joon Kim">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Seok Joon Kim">
+  <meta property="og:title" content="Learning Fast, Tool-Aware Collision Avoidance — Seok Joon Kim">
+  <meta property="og:description" content="Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots. IEEE RA-L 2025.">
+  <meta property="og:url" content="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/">
+  <meta property="og:image" content="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Learning Fast, Tool-Aware Collision Avoidance — Seok Joon Kim">
+  <meta name="twitter:description" content="Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots. IEEE RA-L 2025.">
+  <meta name="twitter:image" content="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/og.jpg">
+  <meta name="citation_title" content="Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots">
+  <meta name="citation_author" content="Lee, Joonho">
+  <meta name="citation_author" content="Kim, Yunho">
+  <meta name="citation_author" content="Kim, Seokjoon">
+  <meta name="citation_author" content="Nguyen, Quan">
+  <meta name="citation_author" content="Heo, Young Jin">
+  <meta name="citation_publication_date" content="2025">
+  <meta name="citation_journal_title" content="IEEE Robotics and Automation Letters">
+  <meta name="citation_volume" content="10">
+  <meta name="citation_issue" content="8">
+  <meta name="citation_firstpage" content="7731">
+  <meta name="citation_lastpage" content="7738">
+  <meta name="citation_doi" content="10.1109/LRA.2025.3579207">
+  <meta name="citation_arxiv_id" content="2508.20457">
+  <meta name="citation_abstract_html_url" content="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/">
+  <meta name="citation_pdf_url" content="https://knsjoon.github.io/projects/tool-aware-collision-avoidance/paper.pdf">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css">
 </head>
@@ -24,6 +54,20 @@
       <figure class="project-figure"><img src="images/main-modes.webp" alt="Engage mode allows tool contact while picking; protective mode forbids all contact while transporting"><figcaption><strong>Pick-and-place with two interaction modes.</strong> Engage mode lets the tool contact objects while picking (blue); protective mode prohibits contact for both tool and robot body during transport (red).</figcaption></figure>
       <p class="lead">Collaborative robots must avoid people and obstacles in dynamic scenes, yet many tasks require the tool to touch objects on purpose, and the tool itself changes from task to task. This work introduces a tool-aware collision-avoidance system that adjusts in real time to different tool sizes and to the mode of tool–environment interaction. A learned perception model filters the robot and its tool out of the point cloud, reasons about occluded regions, and predicts collision risk under partial observability; a control policy trained with constrained reinforcement learning then produces smooth avoidance manoeuvres in under 10 ms. An interaction-mode input sets contact permissions: engage mode lets the tool make contact during picking, while protective mode forbids all contact during transport. In simulated and real-world tests, the system outperforms traditional approaches (APF, MPPI) in dynamic environments while keeping sub-millimetre accuracy, and runs at about 60% lower computational cost than a state-of-the-art GPU-based planner.</p>
       <div class="project-links"><a class="button button-dark" href="paper.pdf" target="_blank" rel="noreferrer">Paper (PDF)</a><a class="button" href="../../index.html#publications">All publications</a></div>
+    </div></div></section>
+    <section id="citation" class="paper-section"><div class="wrap paper-grid"><div class="paper-index"><p>Citation</p></div><div class="paper-content">
+      <h2>Citation</h2>
+<pre class="citation">@article{lee2025toolaware,
+  title   = {Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots},
+  author  = {Lee, Joonho and Kim, Yunho and Kim, Seokjoon and Nguyen, Quan and Heo, Young Jin},
+  journal = {IEEE Robotics and Automation Letters},
+  volume  = {10},
+  number  = {8},
+  pages   = {7731--7738},
+  year    = {2025},
+  doi     = {10.1109/LRA.2025.3579207}
+}</pre>
+      <div class="project-links"><a class="button button-dark" href="paper.pdf" target="_blank" rel="noreferrer">Paper (PDF)</a><a class="button" href="https://arxiv.org/abs/2508.20457" target="_blank" rel="noreferrer">arXiv</a><a class="button" href="https://doi.org/10.1109/LRA.2025.3579207" target="_blank" rel="noreferrer">DOI</a><a class="button" href="../../index.html#publications">All publications</a></div>
     </div></div></section>
   </main>
   <footer class="site-footer wrap"><span>© <span id="year"></span> Seok Joon Kim</span><a href="#top">Back to top</a></footer><script src="../../script.js"></script>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://knsjoon.github.io/</loc><lastmod>2026-11-27</lastmod><priority>1.0</priority></url>
+  <url><loc>https://knsjoon.github.io/awards/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/maxscan/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/h2h2r/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/ahead/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/tool-aware-collision-avoidance/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/roomrecon/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/panoramic-segmentation/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://knsjoon.github.io/projects/lidar-odometry/</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
+</urlset>

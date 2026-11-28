@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://knsjoon.github.io/sitemap.xml
